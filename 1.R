@@ -1,0 +1,8 @@
+bitmap(file="out.png")
+plot(1:10)
+v<-c(2,5.5,6)
+t<-c(8,3,8)
+print(v+t)
+a<-c(2,3,4,5)
+b<-c(2,3,6,7)
+print(a==b)
